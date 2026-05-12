@@ -1,0 +1,1 @@
+console.log("ZYNOX WEBSITE LOADED");
